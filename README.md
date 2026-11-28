@@ -19,7 +19,7 @@
 - **Slide Hướng Dẫn Bày Lễ Google Slides:** [https://docs.google.com/presentation/d/e/2PACX-1vT-zY47TEBAYvDq1yUAP8_c1KJzrEdq-keWHRt3NqdACpJRXM7roGMtFQsjA--f11413cFCjba5S3ur/pub?start=false&loop=false&delayms=3000](https://docs.google.com/presentation/d/e/2PACX-1vT-zY47TEBAYvDq1yUAP8_c1KJzrEdq-keWHRt3NqdACpJRXM7roGMtFQsjA--f11413cFCjba5S3ur/pub?start=false&loop=false&delayms=3000)
 - **Phiếu Tư Vấn & Đặt Lịch Nhanh Google Forms:** [https://docs.google.com/forms/d/e/1FAIpQLSe6rFYL-lpJVeWJMEUFnS32wqx4VtJcmbEwJvqatu5VTarpOQ/viewform](https://docs.google.com/forms/d/e/1FAIpQLSe6rFYL-lpJVeWJMEUFnS32wqx4VtJcmbEwJvqatu5VTarpOQ/viewform)
 - **Chuyên Trang Văn Hóa Blogger:** [https://docungvanphuc.blogspot.com/](https://docungvanphuc.blogspot.com/)
-- **Kênh YouTube Chính Thức:** [https://www.youtube.com/@docungvanphuc](https://www.youtube.com/@docungvanphuc)
+- **Kênh YouTube Chính Thức:** [https://www.youtube.com/@docungvanphuc](https://www.youtube.com/@docungvanphuc) ([Playlist Tết Đinh Mùi 2027](https://www.youtube.com/playlist?list=PLBcY_MFYLnts))
 
 ---
 
@@ -51,21 +51,27 @@
 
 ---
 
-## 4. Thư Viện Cẩm Nang Chuyên Sâu Lễ Nghi & Phong Tục Cổ Truyền Mới Nhất (2027)
+## 4. Thư Viện 22 Cẩm Nang Chuyên Sâu Lễ Nghi & Phong Tục Cổ Truyền Mới Nhất (2027)
 
 - [Nên Cúng Tất Niên Trước Hay Cúng Ông Công Ông Táo Trước?](https://docungvanphuc.com/blog/nen-cung-tat-nien-truoc-hay-cung-ong-cong-ong-tao-truoc-2027.html)
 - [Cúng Ông Công Ông Táo 23 Tháng Chạp 3 Miền Bắc – Trung – Nam Khác Nhau Thế Nào?](https://docungvanphuc.com/blog/cung-ong-cong-ong-tao-23-thang-chap-3-mien-bac-trung-nam-khac-nhau-the-nao.html)
 - [Cách Thả Cá Chép Ngày 23 Tháng Chạp Đúng Phong Tục Nhân Văn](https://docungvanphuc.com/blog/cach-tha-ca-chep-ngay-23-thang-chap-ong-cong-ong-tao-dung-phong-tuc-2027.html)
 - [Cách Trang Trí & Sắp Xếp Bàn Thờ Gia Tiên Ngày Tết Nguyên Đán 2027](https://docungvanphuc.com/blog/cach-trang-tri-sap-xep-ban-tho-gia-tien-ngay-tet-nguyen-dan-2027.html)
+- [Thủ Tục Thay Bát Hương Mới & Đổi Bàn Thờ Gia Tiên – Thần Tài Cuối Năm 2027](https://docungvanphuc.com/blog/thu-tuc-thay-bat-huong-moi-doi-ban-tho-gia-tien-than-tai-cuoi-nam-2027.html)
+- [Các Loại Hoa Tươi & Trái Cây Nên Cúng Và Kiêng Kỵ Trên Bàn Thờ Tết 2027](https://docungvanphuc.com/blog/cac-loai-hoa-tuoi-va-trai-cay-nen-cung-kieng-ky-tren-ban-tho-tet-2027.html)
 - [Mâm Cúng Chay Tất Niên, Giao Thừa & Mùng 1 Tết Đinh Mùi 2027](https://docungvanphuc.com/do-cung/mam-cung-chay-tat-nien-giao-thua-mung-1-tet-dinh-mui-2027.html)
 - [Đặt Gà Trống Luộc Chéo Cánh Tiên Ngậm Bông Hồng Cúng Tết & Giao Thừa](https://docungvanphuc.com/do-cung/dat-ga-trong-luoc-cheo-canh-tien-ngam-bong-hong-cung-tet-giao-thua-tphcm-2027.html)
 - [Cách Luộc Gà Cúng & Hâm Nóng Heo Quay, Xôi Gấc Không Bị Khô Ngày Tết](https://docungvanphuc.com/blog/cach-luoc-ga-cung-va-ham-nong-heo-quay-xoi-gac-khong-bi-kho-ngay-tet.html)
+- [Nghi Thức Hạ Lễ, Xử Lý Muối Gạo & Thụ Lộc Sau Khi Cúng Đúng Phong Tục](https://docungvanphuc.com/blog/nghi-thuc-ha-le-xu-ly-muoi-gao-va-thu-loc-sau-khi-cung-dung-phong-tuc.html)
 - [Hướng Xuất Hành & Giờ Đẹp Mùng 1, Mùng 2, Mùng 4 Tết Đinh Mùi 2027](https://docungvanphuc.com/blog/huong-xuat-hanh-va-gio-dep-mung-1-mung-2-mung-4-tet-dinh-mui-2027.html)
 - [Cúng Khai Trương Nên Cúng Chay Hay Mặn & Cách Chọn Người Hợp Tuổi Mở Hàng 2027](https://docungvanphuc.com/blog/cung-khai-truong-nen-cung-chay-hay-cung-man-cach-chon-nguoi-mo-hang-2027.html)
 - [Mâm Cúng Khai Trương Nhỏ Gọn Tiết Kiệm Cho Ki-ốt, Quầy Sạp & Hộ Kinh Doanh](https://docungvanphuc.com/do-cung/mam-cung-khai-truong-nho-gon-tiet-kiem-cho-kiot-quay-sap-ho-kinh-doanh-2027.html)
 - [Nhà Không Có Bàn Thờ Thần Tài Có Cúng Vía Thần Tài Mùng 10 Tết Được Không?](https://docungvanphuc.com/blog/nha-khong-co-ban-tho-than-tai-co-cung-via-than-tai-mung-10-tet-duoc-khong-2027.html)
+- [Mâm Cúng Thôi Nôi Cho Bé Trai & Bé Gái Tuổi Bính Ngọ (Sinh Năm 2026 Tròn 1 Tuổi 2027)](https://docungvanphuc.com/do-cung/mam-cung-thoi-noi-cho-be-trai-be-gai-tuoi-binh-ngo-sinh-nam-2026-tron-1-tuoi-2027.html)
+- [Mâm Cúng Đầy Tháng Cho Bé Sinh Năm Đinh Mùi 2027 (Mệnh Thiên Hà Thủy)](https://docungvanphuc.com/do-cung/mam-cung-day-thang-cho-be-sinh-nam-dinh-mui-2027-menh-thien-ha-thuy.html)
 - [Cách Bày Mâm Cúng Đầy Tháng – Thôi Nôi 2 Bàn (3 Đức Ông & 12 Bà Mụ)](https://docungvanphuc.com/blog/cach-bay-mam-cung-day-thang-thoi-noi-2-ban-3-duc-ong-12-ba-mu-dong-binh-tay-qua.html)
 - [Cúng Đầy Tháng Cho Bé Sinh Tháng Chạp Thiếu Vắt Sang Tháng Giêng 2027](https://docungvanphuc.com/blog/cung-day-thang-cho-be-sinh-thang-chap-thang-thieu-sang-thang-gieng-2027.html)
 - [Mâm Cúng Đầy Cữ (7 Ngày Bé Trai, 9 Ngày Bé Gái) Sau Sinh Chuẩn Dân Gian](https://docungvanphuc.com/do-cung/mam-cung-day-cu-7-ngay-be-trai-9-ngay-be-gai-sau-sinh-chuan-dan-gian.html)
 - [Cách Chọn Ngày Tốt & Lễ Vật Cúng Cất Nóc – Thượng Lương Đổ Mái Nhà 2027](https://docungvanphuc.com/do-cung/cach-chon-ngay-tot-va-le-vat-cung-cat-noc-do-mai-nha-nam-dinh-mui-2027.html)
 - [Cúng Cô Hồn Mùng 2 Và 16 Âm Lịch Hàng Tháng Cho Cửa Hàng, Công Ty](https://docungvanphuc.com/cac-bai-van-khan/cung-co-hon-mung-2-va-16-am-lich-hang-thang-cho-cua-hang-cong-ty-2027.html)
+- [Cúng Xe Ô Tô Hàng Tháng Mùng 2 & 16 Âm Lịch Và Tất Niên Đội Xe 2027](https://docungvanphuc.com/cac-bai-van-khan/cung-xe-o-to-hang-thang-mung-2-va-16-am-lich-tat-nien-doi-xe-2027.html)
