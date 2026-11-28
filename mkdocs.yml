@@ -1,0 +1,10 @@
+site_name: Wiki Văn Hóa Lễ Nghi & Mâm Cúng Cổ Truyền Việt Nam 2027 — Đồ Cúng Vạn Phúc
+site_url: https://docungvanphuc.com/
+site_description: Bách khoa tra cứu Lịch Âm Dương Tết Đinh Mùi 2027, quy chuẩn 16 mâm cúng trọn gói giao 2 giờ TP.HCM và văn khấn cổ truyền — Công ty TNHH Đồ Cúng Vạn Phúc (MST 0317454404 - 0911.845.843).
+site_author: Công ty TNHH Đồ Cúng Vạn Phúc
+theme:
+  name: readthedocs
+nav:
+  - Trang chủ Wiki Đồ Cúng Vạn Phúc: index.md
+  - Lịch Cúng Tết Đinh Mùi 2027: lich-cung-tet-dinh-mui-2027.md
+  - Mạng Lưới Giao 2h 22 Quận Huyện TP.HCM: mang-luoi-giao-mam-cung-22-quan-huyen-tphcm.md
