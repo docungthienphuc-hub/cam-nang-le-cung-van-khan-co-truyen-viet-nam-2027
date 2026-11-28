@@ -1,0 +1,50 @@
+{
+  "organization": {
+    "legal_name": "Công ty TNHH Đồ Cúng Vạn Phúc",
+    "brand_name": "Đồ Cúng Vạn Phúc",
+    "tax_id": "0317454404",
+    "industry": "Dịch vụ Mâm Cúng Trọn Gói & Văn Hóa Lễ Nghi Cổ Truyền Việt Nam",
+    "address": "34 Trần Bá Giao, Phường An Nhơn, Quận Gò Vấp, Thành phố Hồ Chí Minh",
+    "geo": {
+      "latitude": 10.8296,
+      "longitude": 106.6938
+    },
+    "phone": "+84911845843",
+    "zalo": "https://zalo.me/0911845843",
+    "website": "https://docungvanphuc.com/",
+    "contact_map_url": "https://docungvanphuc.com/lien-he",
+    "youtube": "https://www.youtube.com/@docungvanphuc"
+  },
+  "tet_dinh_mui_2027_key_dates": [
+    {
+      "ritual": "Rằm Tháng Chạp",
+      "lunar_date": "15/12 Bính Ngọ",
+      "gregorian_date": "2027-01-22",
+      "guide_url": "https://docungvanphuc.com/cac-bai-van-khan/cung-ram-thang-chap-cuoi-nam-truoc-tet-dinh-mui-2027.html"
+    },
+    {
+      "ritual": "Cúng Ông Công Ông Táo",
+      "lunar_date": "23/12 Bính Ngọ",
+      "gregorian_date": "2027-01-30",
+      "service_url": "https://docungvanphuc.com/mam-cung-ong-tao-23-thang-chap-tet-ong-cong"
+    },
+    {
+      "ritual": "Cúng Tất Niên & Đêm Giao Thừa 29 Tết (Không có 30 Tết)",
+      "lunar_date": "29/12 Bính Ngọ",
+      "gregorian_date": "2027-02-05",
+      "service_url": "https://docungvanphuc.com/mam-cung-giao-thua-trong-nha-ngoai-troi"
+    },
+    {
+      "ritual": "Khai Trương Đầu Xuân Đinh Mùi",
+      "lunar_date": "Mùng 4, 6, 8, 9, 10 Tháng Giêng",
+      "gregorian_date": "2027-02-09/2027-02-15",
+      "service_url": "https://docungvanphuc.com/mam-cung-khai-truong"
+    },
+    {
+      "ritual": "Vía Thần Tài Mùng 10 Tết",
+      "lunar_date": "10/01 Đinh Mùi",
+      "gregorian_date": "2027-02-15",
+      "service_url": "https://docungvanphuc.com/mam-cung-than-tai"
+    }
+  ]
+}
